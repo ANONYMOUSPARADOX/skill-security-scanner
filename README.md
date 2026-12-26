@@ -64,9 +64,6 @@ python3 <scanner-folder>/scripts/scan.py <all-skills-folder> --format both --out
 - Instructions that tell the agent to hide things from you or skip your approval
 - Code that deletes files or sends data to outside websites
 
-## Honest limits
-
-The scanner reads patterns in files. A clean result is not proof a skill is safe. A worrying result is not proof a skill is bad. Some good skills need a private key or an install step for honest reasons. Read the findings and decide with your own eyes.
 
 ## Requirements
 
